@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Order - Dart Order Management System</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="page-header">
+      <h1>My Order</h1>
+    </header>
+
+    <main>
+      <section class="form-section" aria-label="Add order form">
+        <form id="orderForm" novalidate>
+          <div class="form-row form-row-2">
+            <div class="field-group">
+              <label for="itemInput">Item</label>
+              <input id="itemInput" name="Item" type="text" placeholder="Item" required autocomplete="off">
+            </div>
+            <div class="field-group">
+              <label for="itemNameInput">Item Name</label>
+              <input id="itemNameInput" name="ItemName" type="text" placeholder="Item Name" required autocomplete="off">
+            </div>
+          </div>
+
+          <div class="form-row form-row-3">
+            <div class="field-group">
+              <label for="priceInput">Price</label>
+              <input id="priceInput" name="Price" type="number" step="any" min="0.01" placeholder="Price" required>
+            </div>
+            <div class="field-group">
+              <label for="quantityInput">Quantity</label>
+              <input id="quantityInput" name="Quantity" type="number" step="1" min="1" placeholder="Quantity" required>
+            </div>
+            <div class="field-group">
+              <label for="currencyInput">Currency</label>
+              <input id="currencyInput" name="Currency" type="text" value="USD" placeholder="USD" required>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <div id="formFeedback" class="feedback" role="status" aria-live="polite"></div>
+            <button id="submitBtn" type="submit" class="btn-primary">Add Item to Cart</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="toolbar-section" aria-label="Search orders">
+        <div class="summary-pill">
+          <span id="orderSummary">0 items</span>
+        </div>
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input id="searchInput" type="search" placeholder="Search by Item Name..." aria-label="Search Order by ItemName">
+          <button id="clearSearchBtn" type="button" class="clear-btn" title="Clear search" hidden>&times;</button>
+        </div>
+      </section>
+
+      <section class="table-section" aria-label="Order list">
+        <div class="table-container">
+          <table id="orderTable">
+            <thead>
+              <tr>
+                <th>Id</th>
+                <th>Item</th>
+                <th>Item Name</th>
+                <th>Quantity</th>
+                <th>Price</th>
+                <th>Currency</th>
+                <th class="action-col" aria-label="Action"></th>
+              </tr>
+            </thead>
+            <tbody id="orderTableBody">
+              <tr>
+                <td colspan="7" class="empty-state">Loading orders...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      Số 8, Tôn Thất Thuyết, Cầu giấy, Hà Nội
+    </footer>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

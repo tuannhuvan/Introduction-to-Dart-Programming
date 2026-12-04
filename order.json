@@ -1,0 +1,16 @@
+[
+  {
+    "Item": "A1000",
+    "ItemName": "Iphone 15",
+    "Price": 1200,
+    "Currency": "USD",
+    "Quantity": 1
+  },
+  {
+    "Item": "I1000",
+    "ItemName": "Intercorn 16",
+    "Price": 5000,
+    "Currency": "USD",
+    "Quantity": 5
+  }
+]
